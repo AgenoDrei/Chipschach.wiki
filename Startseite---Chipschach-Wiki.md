@@ -1,1 +1,0 @@
-Willkommen in der Chipschach-Wiki auf GitHub

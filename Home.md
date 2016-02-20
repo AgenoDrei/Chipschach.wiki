@@ -1,3 +1,3 @@
 Wilkommen zum Chipschach Wiki!
 
->> Aktueller Stand der Dortmund Kitas <<
+- Stand Kitas in [Dortmund](URL_to_wiki)
